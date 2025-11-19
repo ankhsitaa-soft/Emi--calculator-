@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>EMI ক্যালকুলেটর</title>
+</head>
+<body>
+  <h1>EMI ক্যালকুলেটর</h1>
+  <label>ঋণের পরিমাণ (Principal):</label>
+  <input type="number" id="principal" /><br/><br/>
+  
+  <label>সুদের হার (% বার্ষিক):</label>
+  <input type="number" id="rate" step="0.01" /><br/><br/>
+  
+  <label>সময়কাল (মাস):</label>
+  <input type="number" id="time" /><br/><br/>
+  
+  <button onclick="calculateEMI()">হিসাব করুন</button>
+  
+  <h2 id="result"></h2>
+
+  <script src="script.js"></script>
+</body>
+</html>
